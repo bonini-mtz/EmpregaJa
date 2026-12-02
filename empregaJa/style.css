@@ -1,0 +1,105 @@
+:root {
+  --azul-principal: #0755D9;
+  --azul-escuro: #003399;
+  --amarelo-destaque: #FFC928;
+  --branco: #FFFFFF;
+  --cinza-fundo: #F0F2F5;
+  --cinza-escuro: #263449;
+  --sombra: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: var(--cinza-fundo);
+  color: var(--cinza-escuro);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* NAVEGAÇÃO */
+.topbar {
+  background-color: var(--azul-escuro);
+  height: 60px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.logo-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--branco);
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.logo-header img {
+  height: 36px;
+  border-radius: 4px;
+}
+
+.topbar-nav {
+  display: flex;
+  gap: 15px;
+}
+
+.topbar-nav a {
+  color: var(--branco);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+.topbar-nav a:hover, .topbar-nav a.ativo {
+  background-color: var(--azul-principal);
+}
+
+/* ESTRUTURA DOS CARDS */
+.container-padrao {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 15px;
+  flex: 1;
+  width: 100%;
+}
+
+.card {
+  background-color: var(--branco);
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: var(--sombra);
+}
+
+.hero-box {
+  text-align: center;
+}
+
+.hero-box img {
+  max-width: 130px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* RODAPÉ */
+footer {
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  text-align: center;
+  padding: 15px;
+  font-size: 0.85rem;
+  margin-top: auto;
+}
